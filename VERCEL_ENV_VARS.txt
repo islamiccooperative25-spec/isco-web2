@@ -1,0 +1,22 @@
+# VERCEL ENVIRONMENT VARIABLES - READY TO COPY
+# Copy each variable below and paste into Vercel Dashboard
+
+# ============================================
+# VARIABLE 1: DATABASE_URL
+# ============================================
+DATABASE_URL=postgresql://neondb_owner:npg_yBrP5xE2mjvV@ep-bold-recipe-ahbiskrb-pooler.c-3.us-east-1.aws.neon.tech/neondb?sslmode=require
+
+# ============================================
+# VARIABLE 2: JWT_SECRET (SECURE - GENERATED)
+# ============================================
+JWT_SECRET=JoYUREvxepWBaCzL8SfThl24kPGqcms5FnQ9rD0HMXOIb7gZ
+
+# ============================================
+# VARIABLE 3: NODE_ENV
+# ============================================
+NODE_ENV=production
+
+# ============================================
+# VARIABLE 4: REACT_APP_API_URL
+# ============================================
+REACT_APP_API_URL=/api
